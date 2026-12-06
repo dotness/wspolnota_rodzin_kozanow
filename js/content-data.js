@@ -49,6 +49,19 @@ window.COMMUNITY_DATA = {
   ],
   "news": [
     {
+      "id": 19530,
+      "title": "Konferencja z cyklu Radość Życia: Jak być szczęśliwym dorosłym? Przekaz międzypokoleniowy i tradycja",
+      "date": "2026-12-06",
+      "author": "Wspólnota Rodzin",
+      "slug": "konferencja-z-cyklu-radosc-zycia-jak-byc-szczesliwym-doroslym-przekaz-miedzypokoleniowy-i-tradycja",
+      "featuredImage": "assets/news/19530/1796537801742.jpg",
+      "isVideo": false,
+      "excerpt": "Serdecznie zapraszamy na kolejne spotkanie z cyklu Radość Życia pt. „Jak być szczęśliwym dorosłym? Przekaz międzypokoleniowy i tradycja”. Piątek, 11 grudnia o godz. 19:00 w Oratorium. Prowadzi dr Iwona Niedbalska.",
+      "contentHtml": "<p class=\"article-lead\">Serdecznie zapraszamy na kolejne spotkanie z cyklu <strong>Radość Życia</strong>!</p><p><strong>TEMAT:</strong> „Jak być szczęśliwym dorosłym? Przekaz międzypokoleniowy i tradycja”</p><p><strong>Kiedy?</strong> 11 grudnia (piątek), godz. 19:00.</p><p><strong>Gdzie?</strong> Oratorium przy Parafii p.w. Św. Jadwigi, Wrocław Kozanów, ul. Pilczycka 25.</p><p><strong>Prowadzi:</strong> dr Iwona Niedbalska – lekarz pediatra, doradca życia rodzinnego.</p><p>Podczas spotkania będzie możliwość zakupu książki pt. <em>„Miłości trzeba się uczyć”</em> ks. Aleksandra Zienkiewicza – podręcznika sztuki miłości.</p>",
+      "sourceUrl": "",
+      "attachments": []
+    },
+    {
       "id": 19529,
       "title": "Spotkanie Wspólnoty Rodzin: 11 grudnia 2026 r.",
       "date": "2026-11-18",
